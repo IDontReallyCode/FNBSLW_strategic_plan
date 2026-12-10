@@ -186,7 +186,8 @@ const A=[
  {p:3,t:"Alumni newsletter",d:"Launching this spring."},
  {p:4,t:"Online students",d:"Virtual networking events, and live connections when guest speakers visit our classes."},
  {p:5,t:"Faculty recognition",d:"Faculty who go above and beyond for you will be recognized and rewarded."},
- {p:3,t:"Donations for you",d:"The gifts we receive will go to student experiences and scholarships."}
+ {p:3,t:"Donations for you",d:"The gifts we receive will go to student experiences and scholarships."},
+ {p:1,t:"Learning communities and a first-year seminar",d:"We'll look into SOARS learning communities in finance, and a first-year seminar for finance students."}
 ];
 const c=n=>`--c:var(--p${n})`;
 document.getElementById('route').innerHTML=J.map((s,i)=>`<li style="${c(s.p)}"><span class="stop">${i+1}</span><div><span class="when">${s.w}</span><h3>${s.h}</h3><ul>${s.l.map(x=>`<li>${x}</li>`).join('')}</ul><span class="tag">Priority ${s.p}</span>${s.x?` <span class="tag" style="${c(s.x)}">Priority ${s.x}</span>`:''}</div></li>`).join('');
