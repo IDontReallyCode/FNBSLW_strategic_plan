@@ -59,6 +59,9 @@ summary:focus-visible{outline:3px solid var(--p3);outline-offset:4px}
 details[open] .body{animation:in .35s ease-out}
 @keyframes in{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
 .lead{font-size:clamp(18px,2.3vw,21px);max-width:60ch}
+.more{justify-self:start;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 18px;border:2px solid var(--p3);border-radius:999px;color:var(--p3);font-weight:600;text-decoration:none}
+.more:hover{background:var(--p3);color:#fff}
+.more:focus-visible{outline:3px solid var(--p3);outline-offset:3px}
 </style>
 
 <details class="sec" id="journey">
@@ -106,6 +109,7 @@ details[open] .body{animation:in .35s ease-out}
 .vis p+p{margin-top:12px;font-weight:600;font-size:clamp(18px,2.4vw,23px);opacity:.85}
 </style>
 <div class="vis"><p>We will meet students where they are and push them further in finance than they thought they could go.</p><p>Employers and graduate programs will look to us first.</p></div>
+<a class="more" href="1_vision.html">Read the full vision <span aria-hidden="true">&rarr;</span></a>
 </div>
 </details>
 
@@ -124,6 +128,7 @@ details[open] .body{animation:in .35s ease-out}
 </style>
 <p class="lead">They work together, at the same time. The first four all rest on the fifth.</p>
 <ol class="pri" id="pri"></ol>
+<a class="more" href="3_priorities.html">See all five priorities, with goals and objectives <span aria-hidden="true">&rarr;</span></a>
 </div>
 </details>
 
@@ -169,8 +174,8 @@ const P=[
  {n:5,t:"Faculty time and talent",d:"Every priority depends on our faculty, so we protect their time and recognize their work."}
 ];
 const J=[
- {p:1,w:"Day one",h:"You declare finance and meet your mentor",l:["A junior becomes your peer mentor.","You feel part of the finance community from the start."]},
- {p:1,x:3,w:"First year",h:"Every freshman attends Finance Day",l:["You learn about careers in finance.","You meet the clubs: real estate, banking, financial planning, CMC, and more.","You discover the applied programs and the different paths you could take.","As a sophomore, you come back to Finance Day for mock interviews with our partners and alumni."]},
+ {p:1,w:"Day one as a freshman",h:"You declare finance and meet your peer mentor",l:["A junior becomes your peer mentor for your freshman year.","You feel part of the finance community from the start."]},
+ {p:1,x:3,w:"First year",h:"Every freshman attends Finance Day",l:["You learn about careers in finance.","You meet the clubs: CMC and Real Estate, and now Banking, Financial Planning, Fintech, and more.","You discover the applied programs and the different paths you could take.","As a sophomore, you come back to Finance Day for mock interviews with our partners and alumni."]},
  {p:3,w:"Throughout your degree",h:"Firms come into your classroom",l:["You work on real cases brought in by our partners.","You present your solutions in front of those business partners."]},
  {p:5,w:"All along",h:"Faculty are there for everyone",l:["Students who are struggling.","Students who are doing well but are shy.","Students who want more of a challenge."]},
  {p:3,w:"When you go the extra mile",h:"We support you",l:["Scholarships, competitions, trips, and experiences that money shouldn't keep you from."]}
