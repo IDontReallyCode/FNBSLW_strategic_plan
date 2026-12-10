@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our vision for Finance</title>
+<meta name="claude:search" content="An interactive presentation of a university finance department's vision for students. Big section titles open on click to reveal a student journey drawn as a route of stations, the outcomes, five strategic priorities and the first action items. Hovering or tapping an action item lights up the priority it serves. Works on a laptop and a phone.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* VOICE everyday, talking to students, warm and confident
+   IDEA a printed route map of a student's path through the department
+   PICTURE the journey as one bold route through colored stations
+   COLOUR white ground, ink, the plan's five priority colours
+   TYPE Archivo + IBM Plex Sans (the department's own pages)
+   LAYOUT big stacked titles that open; one column on phone */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f151d);--ink:light-dark(#16202D,#eef2f6);--muted:light-dark(#566173,#a7b1be);--rule:light-dark(#D6DCE4,#2a3441);--tint:light-dark(#F1F4F7,#18212c);
+--p1:light-dark(#0E7C78,#3cc0b9);--p2:light-dark(#A86200,#e3a043);--p3:light-dark(#3D4DB5,#8d9cf2);--p4:light-dark(#B03469,#ec7aa8);--p5:light-dark(#3B7936,#7cc474)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+p,h1,h2,h3,ul,ol{margin:0}
+.wrap{max-width:980px;margin:0 auto;padding:24px max(4vw,16px) 56px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+<style>
+.top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px 16px;border-bottom:2px solid var(--ink);padding-bottom:10px;font-size:14px;color:var(--muted)}
+.top b{color:var(--ink);font-family:Archivo,sans-serif;font-size:16px}
+.hero{padding:34px 0 26px;display:grid;gap:14px}
+.hero h1{font-family:Archivo,"Arial Narrow",sans-serif;font-weight:800;font-size:clamp(34px,6vw,58px);line-height:1.04;letter-spacing:-.02em;text-wrap:balance}
+.hero p{font-size:clamp(18px,2.4vw,22px);color:var(--muted);max-width:44ch}
+.bar{display:flex;gap:10px;flex-wrap:wrap}
+.bar button{font:inherit;font-size:15px;min-height:44px;padding:8px 18px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);border-radius:999px;cursor:pointer}
+.bar button:hover{background:var(--ink);color:var(--bg)}
+</style>
+<header class="top"><b>Department of Finance and Business Law</b><span>UW-Whitewater · College of Business and Economics</span></header>
+<section class="hero">
+  <h1>Picture the department we are building</h1>
+  <p>It won't happen overnight. Here is where we're headed, and how we get there. Tap each title to open it.</p>
+  <div class="bar"><button type="button" id="openAll">Open everything</button><button type="button" id="closeAll">Close everything</button></div>
+</section>
+
+<style>
+details.sec{border-top:2px solid var(--ink)}
+details.sec:last-of-type{border-bottom:2px solid var(--ink)}
+summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) 44px;align-items:center;gap:12px;padding:22px 0;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary h2{font-family:Archivo,"Arial Narrow",sans-serif;font-weight:800;font-size:clamp(26px,4.4vw,42px);line-height:1.08;letter-spacing:-.015em;text-wrap:balance}
+summary .pm{width:44px;height:44px;border-radius:50%;border:2px solid var(--ink);display:grid;place-items:center;font-size:26px;line-height:1;transition:transform .25s}
+details[open]>summary .pm{transform:rotate(45deg);background:var(--ink);color:var(--bg)}
+summary:hover h2{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}
+summary:focus-visible{outline:3px solid var(--p3);outline-offset:4px}
+.body{padding:0 0 32px;display:grid;gap:18px}
+details[open] .body{animation:in .35s ease-out}
+@keyframes in{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+.lead{font-size:clamp(18px,2.3vw,21px);max-width:60ch}
+</style>
+
+<details class="sec" id="journey">
+<summary><h2>Your journey through finance</h2><span class="pm" aria-hidden="true">+</span></summary>
+<div class="body">
+<style>
+.route{list-style:none;padding:0;display:grid;gap:0;position:relative}
+.route>li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:16px;position:relative;padding-bottom:26px}
+.route>li::before{content:"";position:absolute;left:23px;top:44px;bottom:-4px;width:6px;background:var(--c);opacity:.35;border-radius:3px}
+.route>li:last-child::before{display:none}
+.stop{width:52px;height:52px;border-radius:50%;background:var(--c);color:#fff;display:grid;place-items:center;font-family:Archivo,sans-serif;font-weight:800;font-size:20px;box-shadow:0 0 0 5px var(--bg),0 0 0 7px var(--c)}
+.route h3{font-family:Archivo,sans-serif;font-weight:700;font-size:22px;line-height:1.2;padding-top:10px}
+.route .when{display:inline-block;font-size:14px;font-weight:600;color:var(--c);margin-bottom:2px}
+.route ul{padding-left:1.1em;display:grid;gap:4px;margin-top:6px}
+.tag{display:inline-block;margin-top:8px;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;border:1.5px solid var(--c);color:var(--c)}
+</style>
+<ol class="route" id="route"></ol>
+</div>
+</details>
+
+<details class="sec" id="payoff">
+<summary><h2>Where it takes you</h2><span class="pm" aria-hidden="true">+</span></summary>
+<div class="body">
+<style>
+.pay{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.pay li{background:var(--tint);padding:18px;border-radius:6px;display:grid;gap:6px;align-content:start}
+.pay b{font-family:Archivo,sans-serif;font-size:20px;line-height:1.2}
+.pay span{color:var(--muted);font-size:16px}
+</style>
+<ul class="pay">
+  <li><b>An internship as early as sophomore year</b><span>You're ready sooner, because you started sooner.</span></li>
+  <li><b>A great job or a strong graduate program</b><span>Master's, law, and doctoral programs know our students.</span></li>
+  <li><b>Employers come to us first</b><span>They know our students, so they look here for interns and new hires.</span></li>
+  <li><b>You come back</b><span>Years later, as an alumnus, mentor, or partner, you help the next student do the same.</span></li>
+</ul>
+</div>
+</details>
+
+<details class="sec" id="vision">
+<summary><h2>Our vision</h2><span class="pm" aria-hidden="true">+</span></summary>
+<div class="body">
+<style>
+.vis{background:var(--ink);color:var(--bg);padding:clamp(22px,4vw,40px);border-radius:6px}
+.vis p{font-family:Archivo,sans-serif;font-weight:700;font-size:clamp(24px,3.6vw,36px);line-height:1.2;text-wrap:balance}
+.vis p+p{margin-top:12px;font-weight:600;font-size:clamp(18px,2.4vw,23px);opacity:.85}
+</style>
+<div class="vis"><p>We will meet students where they are and push them further in finance than they thought they could go.</p><p>Employers and graduate programs will look to us first.</p></div>
+</div>
+</details>
+
+<details class="sec" id="priorities">
+<summary><h2>How we get there: five strategic priorities</h2><span class="pm" aria-hidden="true">+</span></summary>
+<div class="body">
+<style>
+.pri{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.pri li{border:2px solid var(--rule);border-left:8px solid var(--c);border-radius:6px;padding:14px 16px;display:grid;gap:4px;transition:background .2s,border-color .2s,transform .2s}
+.pri li.base{grid-column:1/-1}
+.pri .n{font-weight:600;font-size:14px;color:var(--c)}
+.pri b{font-family:Archivo,sans-serif;font-size:20px;line-height:1.2}
+.pri span{color:var(--muted);font-size:16px}
+.lit{background:color-mix(in srgb,var(--c) 16%,var(--bg))!important;border-color:var(--c)!important;transform:translateY(-2px)}
+@media (max-width:600px){.pri{grid-template-columns:1fr}}
+</style>
+<p class="lead">They work together, at the same time. The first four all rest on the fifth.</p>
+<ol class="pri" id="pri"></ol>
+</div>
+</details>
+
+<details class="sec" id="actions">
+<summary><h2>What we're starting now</h2><span class="pm" aria-hidden="true">+</span></summary>
+<div class="body">
+<style>
+.strip{display:flex;flex-wrap:wrap;gap:8px;position:sticky;top:0;z-index:2;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--rule)}
+.strip span{font-size:14px;font-weight:600;padding:6px 12px;border-radius:999px;border:2px solid var(--c);color:var(--c);transition:background .2s,color .2s,transform .2s}
+.strip span.lit{background:var(--c)!important;color:#fff;transform:scale(1.06)}
+.act{list-style:none;padding:0;display:grid;gap:10px}
+.act li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;padding:14px;border-radius:6px;border:2px solid var(--rule);cursor:pointer;transition:border-color .2s,background .2s}
+.act li:hover,.act li:focus-visible,.act li.on{border-color:var(--c);background:color-mix(in srgb,var(--c) 8%,var(--bg));outline:none}
+.act .num{width:44px;height:44px;border-radius:50%;background:var(--c);color:#fff;display:grid;place-items:center;font-family:Archivo,sans-serif;font-weight:800;font-size:19px}
+.act b{font-family:Archivo,sans-serif;font-size:20px;line-height:1.25;display:block}
+.act p{color:var(--muted);font-size:16px;margin-top:2px}
+.act .tag{margin-top:8px}
+.hint{font-size:14px;color:var(--muted)}
+</style>
+<p class="hint">Point at an action (or tap it on your phone) to see which priority it serves.</p>
+<div class="strip" id="strip" aria-hidden="true"></div>
+<ol class="act" id="act"></ol>
+</div>
+</details>
+
+<style>
+.close{margin-top:36px;background:var(--p3);color:#fff;padding:clamp(24px,4vw,40px);border-radius:6px;display:grid;gap:8px}
+.close p{font-family:Archivo,sans-serif;font-weight:700;font-size:clamp(22px,3.4vw,34px);line-height:1.2;text-wrap:balance}
+.close p:last-child{font-size:clamp(24px,3.8vw,38px);font-weight:800}
+.foot{margin-top:20px;font-size:14px;color:var(--muted)}
+</style>
+<section class="close"><p>We know where we are. We know where we could be.</p><p>And you're part of how we get there.</p></section>
+<p class="foot">Department of Finance and Business Law · UW-Whitewater</p>
+</main>
+
+<script>
+{
+const P=[
+ {n:1,t:"Meet students early, where they are",d:"We connect with you from the start and help you grow from where you begin."},
+ {n:2,t:"Push students further: applied learning and challenge",d:"Real projects, cases, competitions, and applied programs in every emphasis."},
+ {n:3,t:"Partners and alumni",d:"Firms and alumni support every step, from cases to judging to jobs."},
+ {n:4,t:"A full experience for online students",d:"The same quality, and the same access to professionals and alumni."},
+ {n:5,t:"Faculty time and talent",d:"Every priority depends on our faculty, so we protect their time and recognize their work."}
+];
+const J=[
+ {p:1,w:"Day one",h:"You declare finance and meet your mentor",l:["A junior becomes your peer mentor.","You feel part of the finance community from the start."]},
+ {p:1,x:3,w:"First year",h:"Every freshman attends Finance Day",l:["You learn about careers in finance.","You meet the clubs: real estate, banking, financial planning, CMC, and more.","You discover the applied programs and the different paths you could take.","As a sophomore, you come back to Finance Day for mock interviews with our partners and alumni."]},
+ {p:3,w:"Throughout your degree",h:"Firms come into your classroom",l:["You work on real cases brought in by our partners.","You present your solutions in front of those business partners."]},
+ {p:5,w:"All along",h:"Faculty are there for everyone",l:["Students who are struggling.","Students who are doing well but are shy.","Students who want more of a challenge."]},
+ {p:3,w:"When you go the extra mile",h:"We support you",l:["Scholarships, competitions, trips, and experiences that money shouldn't keep you from."]}
+];
+const A=[
+ {p:1,t:"Peer mentorship",d:"We'll build it step by step over the next few years."},
+ {p:3,t:"Partnerships",d:"JFG is in place, Thrivent has started, and Ellenbecker and Annex are next. We're also looking for a real estate partner soon."},
+ {p:3,t:"Alumni newsletter",d:"Launching this spring."},
+ {p:4,t:"Online students",d:"Virtual networking events, and live connections when guest speakers visit our classes."},
+ {p:5,t:"Faculty recognition",d:"Faculty who go above and beyond for you will be recognized and rewarded."},
+ {p:3,t:"Donations for you",d:"The gifts we receive will go to student experiences and scholarships."}
+];
+const c=n=>`--c:var(--p${n})`;
+document.getElementById('route').innerHTML=J.map((s,i)=>`<li style="${c(s.p)}"><span class="stop">${i+1}</span><div><span class="when">${s.w}</span><h3>${s.h}</h3><ul>${s.l.map(x=>`<li>${x}</li>`).join('')}</ul><span class="tag">Priority ${s.p}</span>${s.x?` <span class="tag" style="${c(s.x)}">Priority ${s.x}</span>`:''}</div></li>`).join('');
+document.getElementById('pri').innerHTML=P.map(p=>`<li data-pr="${p.n}" class="${p.n===5?'base':''}" style="${c(p.n)}"><span class="n">Priority ${p.n}${p.n===5?' · the foundation':''}</span><b>${p.t}</b><span>${p.d}</span></li>`).join('');
+document.getElementById('strip').innerHTML=P.map(p=>`<span data-pr="${p.n}" style="${c(p.n)}">Priority ${p.n}</span>`).join('');
+const act=document.getElementById('act');
+act.innerHTML=A.map((a,i)=>`<li tabindex="0" data-p="${a.p}" style="${c(a.p)}"><span class="num">${i+1}</span><div><b>${a.t}</b><p>${a.d}</p><span class="tag">Priority ${a.p}: ${P[a.p-1].t}</span></div></li>`).join('');
+const light=n=>{document.querySelectorAll('[data-pr]').forEach(e=>e.classList.toggle('lit',String(n)===e.dataset.pr));};
+let pinned=null;
+act.querySelectorAll('li[data-p]').forEach(li=>{
+  li.addEventListener('mouseenter',()=>light(li.dataset.p));
+  li.addEventListener('mouseleave',()=>light(pinned?pinned.dataset.p:null));
+  li.addEventListener('focus',()=>light(li.dataset.p));
+  li.addEventListener('blur',()=>light(pinned?pinned.dataset.p:null));
+  li.addEventListener('click',()=>{
+    if(pinned)pinned.classList.remove('on');
+    pinned=pinned===li?null:li;
+    if(pinned)pinned.classList.add('on');
+    light(pinned?pinned.dataset.p:null);
+  });
+});
+const secs=[...document.querySelectorAll('details.sec')];
+document.getElementById('openAll').addEventListener('click',()=>secs.forEach(d=>d.open=true));
+document.getElementById('closeAll').addEventListener('click',()=>secs.forEach(d=>d.open=false));
+}
+</script>
+</body>
+</html>
